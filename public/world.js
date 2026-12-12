@@ -31,7 +31,8 @@ export const maps = {
     ],
     exits: [
       { x: 17, y: 4, to: 'bedroom', spawn: [17, 12], facing: 'up', name: 'Go upstairs' },
-      { x: 9, y: 14, to: 'town', spawn: [9, 9], facing: 'down', name: 'Step outside' }
+      { x: 9, y: 14, to: 'town', spawn: [9, 9], facing: 'down', name: 'Step outside' },
+      { x: 10, y: 14, to: 'town', spawn: [9, 9], facing: 'down', name: 'Step outside' }
     ]
   },
   town: {

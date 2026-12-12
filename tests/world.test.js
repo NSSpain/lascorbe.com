@@ -53,6 +53,14 @@ test('stairs and doors transition in both directions', () => {
   assert.equal(state.map, 'downstairs');
 });
 
+test('both visible columns of the downstairs front door lead outside', () => {
+  for (const x of [9, 10]) {
+    const state = { ...createState(), map: 'downstairs', x, y: 13 };
+    assert.equal(move(state, 'down').transition, true, `door column ${x}`);
+    assert.equal(state.map, 'town');
+  }
+});
+
 test('all map interactions have content and all stories have readable fallback sections', () => {
   for (const map of Object.values(maps)) for (const object of map.objects) {
     if (object.entry) assert.ok(entries[object.entry] || extras[object.entry], object.entry);
