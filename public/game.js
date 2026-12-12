@@ -130,6 +130,8 @@ window.addEventListener('blur', stopMoving);
 document.addEventListener('visibilitychange', stopMoving);
 document.addEventListener('focusout', event => { if (!event.relatedTarget || !canvas.closest('.game-section').contains(event.relatedTarget)) stopMoving(); });
 
+// A held touch is game input, not a request for the browser's context menu.
+document.querySelector('.console-controls').addEventListener('contextmenu', event => event.preventDefault());
 document.querySelectorAll('[data-direction]').forEach(button => {
   button.addEventListener('pointerdown', event => {
     event.preventDefault(); stopMoving(); canvas.focus({ preventScroll: true });
