@@ -1,0 +1,13 @@
+{
+  "name": "lascorbe-world",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An original, pocket-sized world for Luis Ascorbe's personal website",
+  "scripts": {
+    "dev": "python3 -m http.server 8000 --bind 0.0.0.0 --directory public",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check public/game.js && node --check public/world.js && node --check public/render.js && node --check public/audio.js && node --check public/content.js"
+  },
+  "engines": { "node": ">=22" }
+}
